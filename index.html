@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Fundamentals Mastery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>PLP Week 5 Project | JavaScript Fundamentals</h1>
+        <p>Interactive examples of variables, functions, loops, and DOM manipulation</p>
+    </header>
+
+    <main class="container">
+        <!-- Part 1: JavaScript Basics -->
+        <section class="section" id="basics-section">
+            <h2>🎯 Part 1: JavaScript Basics</h2>
+            <div class="card">
+                <h3>User Information Processor</h3>
+                <div class="input-group">
+                    <label for="user-name">Enter your name:</label>
+                    <input type="text" id="user-name" placeholder="Your name">
+                </div>
+                <div class="input-group">
+                    <label for="user-age">Enter your age:</label>
+                    <input type="number" id="user-age" placeholder="Your age" min="1" max="120">
+                </div>
+                <button id="process-info">Process Information</button>
+                <div id="user-info-result" class="result"></div>
+            </div>
+        </section>
+
+        <!-- Part 2: Functions -->
+        <section class="section" id="functions-section">
+            <h2>❤️ Part 2: JavaScript Functions</h2>
+            <div class="card">
+                <h3>Calculator Functions</h3>
+                <div class="calculator">
+                    <div class="input-row">
+                        <input type="number" id="num1" placeholder="First number">
+                        <select id="operation">
+                            <option value="add">Add (+)</option>
+                            <option value="subtract">Subtract (-)</option>
+                            <option value="multiply">Multiply (×)</option>
+                            <option value="divide">Divide (÷)</option>
+                        </select>
+                        <input type="number" id="num2" placeholder="Second number">
+                    </div>
+                    <button id="calculate">Calculate</button>
+                    <div id="calc-result" class="result"></div>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3>Text Formatter</h3>
+                <div class="input-group">
+                    <label for="text-input">Enter text to format:</label>
+                    <input type="text" id="text-input" placeholder="Enter some text">
+                </div>
+                <div class="button-group">
+                    <button id="uppercase-btn">UPPERCASE</button>
+                    <button id="lowercase-btn">lowercase</button>
+                    <button id="capitalize-btn">Capitalize</button>
+                    <button id="reverse-btn">Reverse</button>
+                </div>
+                <div id="text-result" class="result"></div>
+            </div>
+        </section>
+
+        <!-- Part 3: Loops -->
+        <section class="section" id="loops-section">
+            <h2>🔁 Part 3: JavaScript Loops</h2>
+            <div class="card">
+                <h3>Number Pattern Generator</h3>
+                <div class="input-group">
+                    <label for="pattern-size">Pattern size (1-10):</label>
+                    <input type="number" id="pattern-size" min="1" max="10" value="5">
+                </div>
+                <button id="generate-pattern">Generate Pattern</button>
+                <div id="pattern-result" class="result pattern-display"></div>
+            </div>
+            
+            <div class="card">
+                <h3>Todo List with Array Iteration</h3>
+                <div class="input-group">
+                    <input type="text" id="todo-input" placeholder="Enter a task">
+                    <button id="add-todo">Add Task</button>
+                </div>
+                <ul id="todo-list" class="todo-list"></ul>
+                <div class="todo-stats">
+                    <p>Total tasks: <span id="total-tasks">0</span></p>
+                    <p>Completed tasks: <span id="completed-tasks">0</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Part 4: DOM Manipulation -->
+        <section class="section" id="dom-section">
+            <h2>🌐 Part 4: DOM Manipulation</h2>
+            <div class="card">
+                <h3>Theme Switcher</h3>
+                <button id="theme-toggle" class="theme-btn">Switch to Dark Theme</button>
+                <p class="theme-info">Current theme: <span id="current-theme">Light</span></p>
+            </div>
+            
+            <div class="card">
+                <h3>Dynamic Content Creator</h3>
+                <div class="input-group">
+                    <input type="text" id="content-input" placeholder="Enter content">
+                    <select id="element-type">
+                        <option value="p">Paragraph</option>
+                        <option value="h3">Heading</option>
+                        <option value="span">Span</option>
+                        <option value="div">Div</option>
+                    </select>
+                    <button id="create-element">Create Element</button>
+                </div>
+                <button id="clear-content">Clear All Content</button>
+                <div id="dynamic-content" class="dynamic-area"></div>
+            </div>
+            
+            <div class="card">
+                <h3>Interactive Counter</h3>
+                <div class="counter-display">
+                    <button id="decrease-btn">-</button>
+                    <span id="counter-value">0</span>
+                    <button id="increase-btn">+</button>
+                </div>
+                <div class="counter-controls">
+                    <button id="reset-counter">Reset</button>
+                    <button id="random-counter">Random (1-100)</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; Mohammed | PLP 2025 JavaScript Fundamentals Assignment- Built with HTML, CSS & JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
